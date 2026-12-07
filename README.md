@@ -17,12 +17,18 @@ Student builder in Paris. I design and ship full-stack products and use AI codin
 - **Systems and simulation**: server-authoritative multiplayer, deterministic simulation, double-entry ledgers, SQLite persistence.
 - **Quantitative research**: backtesting pipelines with shared backtest/live code and broker-side risk controls.
 
+#### Featured: Vulqen
+
+[**Vulqen**](https://github.com/Dastinio28/vulqen) is a desktop companion for people who work with AI agents. It follows Claude Code, Codex, ChatGPT, Claude, DeepSeek and Grok sessions by status, lets you answer Claude Code permission prompts without going back to the terminal, and keeps mail, calendar and distractions out of the way during a focus. Released for Windows (v0.8.4) with auto-update.
+
+<a href="https://github.com/Dastinio28/vulqen"><img src="https://raw.githubusercontent.com/Dastinio28/vulqen/main/docs/screenshots/hub-agents.png" alt="Vulqen agents board" width="720"></a>
+
 #### Selected projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Tradeframe**](https://github.com/Dastinio28/tradeframe) | Trading journal in production: web, PWA and Android. Dependency-free Cloudflare Worker for billing, locked-down Firestore rules, strict CSP, offline tests. | JavaScript, Firebase, Cloudflare Workers, Capacitor |
 | [**Vulqen**](https://github.com/Dastinio28/vulqen) | Windows focus companion that tracks AI coding agents and chat assistants, lets you answer Claude Code permission prompts from the desktop, and mutes distractions. | Electron, C# UI Automation, Win32 FFI, OAuth PKCE |
+| [**Tradeframe**](https://github.com/Dastinio28/tradeframe) | Trading journal in production: web, PWA and Android. Dependency-free Cloudflare Worker for billing, locked-down Firestore rules, strict CSP, offline tests. | JavaScript, Firebase, Cloudflare Workers, Capacitor |
 | [**ENTREPRENEUR**](https://github.com/Dastinio28/entrepreneur) | 3D multiplayer business simulation with a server-authoritative, seed-deterministic economy and five AI competitors. 600+ automated tests. | Godot 4, TypeScript, WebSocket, SQLite |
 | [**ibkr-tradebot**](https://github.com/Dastinio28/ibkr-tradebot) | Strategy lab and execution engine for Interactive Brokers, with parity tests between backtest and live, and honestly reported results. | Python, pandas, ib_async |
 | [**Parcelope**](https://github.com/Dastinio28/parcelope) | Browser 3D game where every model and sound is generated in code. Works offline, strict CSP with Trusted Types. | three.js, Vite, Web Audio |
